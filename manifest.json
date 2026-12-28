@@ -1,1 +1,1 @@
-{"name":"My Digital Identity","short_name":"Identity","start_url":"./","display":"standalone","background_color":"#101010","theme_color":"#111111"}
+{"name":"My Digital Identity","short_name":"Identity","start_url":"./","scope":"./","display":"standalone","theme_color":"#10100f","background_color":"#10100f","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
